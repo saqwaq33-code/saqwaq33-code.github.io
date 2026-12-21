@@ -1,2 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://saqwaq33-code.github.io/</loc><lastmod>2026-12-21</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://saqwaq33-code.github.io/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://saqwaq33-code.github.io/cartoons/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq>
+<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/F6if0dZUVhI/hqdefault.jpg</video:thumbnail_loc><video:title>Маленький робот TajikAi — серия 1: Пекарь и потерянные торты</video:title><video:description>Добрый мультфильм для детей про маленького робота TajikAi.</video:description><video:player_loc>https://www.youtube.com/embed/F6if0dZUVhI</video:player_loc><video:family_friendly>yes</video:family_friendly></video:video></url>
+</urlset>
